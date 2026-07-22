@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "source": "2_top_tickers_sentiment.json",
+    "end_date": "2025-10-20",
+    "lags": [
+      1,
+      7
+    ],
+    "benchmark_inverse": "SPY",
+    "model": "modernbert",
+    "underlying_model_name": "tabularisai/ModernFinBERT",
+    "generated_at_utc": "2025-11-16 08:38:13",
+    "diff_definition": "Diff = stock_strategy + inverse_SPY at same entry (equal notional)",
+    "signal_rule": "buy if positive>negative; short if negative>positive; ties skipped"
+  },
+  "per_trade": [
+    {
+      "ticker": "ABAT",
+      "signal": "short",
+      "mentions": 4,
+      "ret_1d_stock": 0.09226189061255907,
+      "ret_1d_spyInv": -1.4911017141350236e-05,
+      "ret_1d_diff": 0.09224697959541772,
+      "ret_7d_stock": 0.2038690369542423,
+      "ret_7d_spyInv": 0.02396845992559582,
+      "ret_7d_diff": 0.22783749687983812
+    },
+    {
+      "ticker": "NVDA",
+      "signal": "short",
+      "mentions": 4,
+      "ret_1d_stock": 0.008103349389427028,
+      "ret_1d_spyInv": -1.4911017141350236e-05,
+      "ret_1d_diff": 0.008088438372285678,
+      "ret_7d_stock": -0.13359611245085956,
+      "ret_7d_spyInv": 0.02396845992559582,
+      "ret_7d_diff": -0.10962765252526374
+    },
+    {
+      "ticker": "TSM",
+      "signal": "buy",
+      "mentions": 2,
+      "ret_1d_stock": -0.010715493149485722,
+      "ret_1d_spyInv": 1.4911017141350236e-05,
+      "ret_1d_diff": -0.010700582132344372,
+      "ret_7d_stock": 0.02482359364406106,
+      "ret_7d_spyInv": -0.02396845992559582,
+      "ret_7d_diff": 0.0008551337184652397
+    },
+    {
+      "ticker": "APLD",
+      "signal": "buy",
+      "mentions": 2,
+      "ret_1d_stock": -0.093593327786615,
+      "ret_1d_spyInv": 1.4911017141350236e-05,
+      "ret_1d_diff": -0.09357841676947365,
+      "ret_7d_stock": -0.04122571849660561,
+      "ret_7d_spyInv": -0.02396845992559582,
+      "ret_7d_diff": -0.06519417842220143
+    },
+    {
+      "ticker": "TSLA",
+      "signal": "buy",
+      "mentions": 2,
+      "ret_1d_stock": -0.010794954856246153,
+      "ret_1d_spyInv": 1.4911017141350236e-05,
+      "ret_1d_diff": -0.010780043839104803,
+      "ret_7d_stock": 0.031468648325608584,
+      "ret_7d_spyInv": -0.02396845992559582,
+      "ret_7d_diff": 0.007500188400012764
+    },
+    {
+      "ticker": "FCF",
+      "signal": "short",
+      "mentions": 2,
+      "ret_1d_stock": 0.0006198390112348573,
+      "ret_1d_spyInv": -1.4911017141350236e-05,
+      "ret_1d_diff": 0.0006049279940935071,
+      "ret_7d_stock": 0.039677569205267105,
+      "ret_7d_spyInv": 0.02396845992559582,
+      "ret_7d_diff": 0.06364602913086292
+    },
+    {
+      "ticker": "SLV",
+      "signal": "buy",
+      "mentions": 2,
+      "ret_1d_stock": -0.08235541082657738,
+      "ret_1d_spyInv": 1.4911017141350236e-05,
+      "ret_1d_diff": -0.08234049980943603,
+      "ret_7d_stock": -0.094090560846818,
+      "ret_7d_spyInv": -0.02396845992559582,
+      "ret_7d_diff": -0.11805902077241381
+    },
+    {
+      "ticker": "GAP",
+      "signal": "short",
+      "mentions": 2,
+      "ret_1d_stock": -0.009554185450175057,
+      "ret_1d_spyInv": -1.4911017141350236e-05,
+      "ret_1d_diff": -0.009569096467316407,
+      "ret_7d_stock": -0.07779804492422238,
+      "ret_7d_spyInv": 0.02396845992559582,
+      "ret_7d_diff": -0.053829584998626556
+    },
+    {
+      "ticker": "SNAP",
+      "signal": "buy",
+      "mentions": 2,
+      "ret_1d_stock": 0.01552391788654428,
+      "ret_1d_spyInv": 1.4911017141350236e-05,
+      "ret_1d_diff": 0.01553882890368563,
+      "ret_7d_stock": 0.0012936289805955958,
+      "ret_7d_spyInv": -0.02396845992559582,
+      "ret_7d_diff": -0.022674830945000224
+    },
+    {
+      "ticker": "SBET",
+      "signal": "buy",
+      "mentions": 1,
+      "ret_1d_stock": -0.03042595067111531,
+      "ret_1d_spyInv": 1.4911017141350236e-05,
+      "ret_1d_diff": -0.03041103965397396,
+      "ret_7d_stock": -0.07978365843267654,
+      "ret_7d_spyInv": -0.02396845992559582,
+      "ret_7d_diff": -0.10375211835827236
+    }
+  ],
+  "summary_equal_weighted_ttest": {
+    "ret_1d_stock": {
+      "n": 10,
+      "mean": -0.012093032584044937,
+      "std": 0.05179809205315158,
+      "t": -0.7382806058758461,
+      "p": 0.46034394931710176,
+      "sig95": false,
+      "sig99": false
+    },
+    "ret_1d_diff": {
+      "n": 10,
+      "mean": -0.012090050380616668,
+      "std": 0.05178915027560924,
+      "t": -0.7382259802578803,
+      "p": 0.4603771377912409,
+      "sig95": false,
+      "sig99": false
+    },
+    "ret_7d_stock": {
+      "n": 10,
+      "mean": -0.012536161804140744,
+      "std": 0.09660456799564393,
+      "t": -0.41036180006806683,
+      "p": 0.6815405639732885,
+      "sig95": false,
+      "sig99": false
+    },
+    "ret_7d_diff": {
+      "n": 10,
+      "mean": -0.017329853789259907,
+      "std": 0.10402841358235979,
+      "t": -0.5267965511016285,
+      "p": 0.5983348782064795,
+      "sig95": false,
+      "sig99": false
+    }
+  },
+  "portfolio_weights": {
+    "equal_weighted": {
+      "stock": {
+        "+1D": -0.012093032584044937,
+        "+7D": -0.012536161804140744
+      },
+      "diff": {
+        "+1D": -0.012090050380616668,
+        "+7D": -0.017329853789259907
+      }
+    },
+    "mention_weighted": {
+      "stock": {
+        "+1D": -0.0004654009132961415,
+        "+7D": -0.001321466462755342
+      },
+      "diff": {
+        "+1D": -0.00046604921838924366,
+        "+7D": -0.0002793595094685671
+      }
+    }
+  }
+}

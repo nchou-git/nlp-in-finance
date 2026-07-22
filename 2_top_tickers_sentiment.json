@@ -1,0 +1,315 @@
+{
+  "start_date": "2025-10-13",
+  "end_date": "2025-10-20",
+  "analyzed_posts": 52,
+  "generated_at_utc": "2025-11-16 07:57:07",
+  "model": "ProsusAI/finbert",
+  "models": {
+    "finbert": "ProsusAI/finbert",
+    "modernbert": "tabularisai/ModernFinBERT"
+  },
+  "top_tickers": [
+    {
+      "ticker": "ABAT",
+      "mentions": 4
+    },
+    {
+      "ticker": "NVDA",
+      "mentions": 4
+    },
+    {
+      "ticker": "TSM",
+      "mentions": 2
+    },
+    {
+      "ticker": "APLD",
+      "mentions": 2
+    },
+    {
+      "ticker": "TSLA",
+      "mentions": 2
+    },
+    {
+      "ticker": "FCF",
+      "mentions": 2
+    },
+    {
+      "ticker": "SLV",
+      "mentions": 2
+    },
+    {
+      "ticker": "GAP",
+      "mentions": 2
+    },
+    {
+      "ticker": "SNAP",
+      "mentions": 2
+    },
+    {
+      "ticker": "SBET",
+      "mentions": 1
+    }
+  ],
+  "tickers": {
+    "ABAT": {
+      "mentions": 4,
+      "good": 0,
+      "bad": 0,
+      "neutral": 4,
+      "avg_probs": {
+        "positive": 0.059443,
+        "negative": 0.161441,
+        "neutral": 0.779116
+      },
+      "sentiment_score": -0.101997,
+      "label": "neutral",
+      "modernbert": {
+        "mentions": 4,
+        "good": 0,
+        "bad": 3,
+        "neutral": 1,
+        "avg_probs": {
+          "positive": 0.017706,
+          "negative": 0.688681,
+          "neutral": 0.293613
+        },
+        "sentiment_score": -0.670976,
+        "label": "bad"
+      }
+    },
+    "NVDA": {
+      "mentions": 4,
+      "good": 0,
+      "bad": 1,
+      "neutral": 3,
+      "avg_probs": {
+        "positive": 0.083179,
+        "negative": 0.25405,
+        "neutral": 0.662771
+      },
+      "sentiment_score": -0.17087,
+      "label": "neutral",
+      "modernbert": {
+        "mentions": 4,
+        "good": 1,
+        "bad": 2,
+        "neutral": 1,
+        "avg_probs": {
+          "positive": 0.296529,
+          "negative": 0.424765,
+          "neutral": 0.278706
+        },
+        "sentiment_score": -0.128236,
+        "label": "bad"
+      }
+    },
+    "TSM": {
+      "mentions": 2,
+      "good": 0,
+      "bad": 0,
+      "neutral": 2,
+      "avg_probs": {
+        "positive": 0.148299,
+        "negative": 0.046968,
+        "neutral": 0.804733
+      },
+      "sentiment_score": 0.101331,
+      "label": "neutral",
+      "modernbert": {
+        "mentions": 2,
+        "good": 2,
+        "bad": 0,
+        "neutral": 0,
+        "avg_probs": {
+          "positive": 0.922684,
+          "negative": 0.02892,
+          "neutral": 0.048396
+        },
+        "sentiment_score": 0.893764,
+        "label": "good"
+      }
+    },
+    "APLD": {
+      "mentions": 2,
+      "good": 0,
+      "bad": 0,
+      "neutral": 2,
+      "avg_probs": {
+        "positive": 0.178616,
+        "negative": 0.026754,
+        "neutral": 0.79463
+      },
+      "sentiment_score": 0.151862,
+      "label": "neutral",
+      "modernbert": {
+        "mentions": 2,
+        "good": 2,
+        "bad": 0,
+        "neutral": 0,
+        "avg_probs": {
+          "positive": 0.949659,
+          "negative": 0.027925,
+          "neutral": 0.022416
+        },
+        "sentiment_score": 0.921735,
+        "label": "good"
+      }
+    },
+    "TSLA": {
+      "mentions": 2,
+      "good": 1,
+      "bad": 0,
+      "neutral": 1,
+      "avg_probs": {
+        "positive": 0.455946,
+        "negative": 0.069924,
+        "neutral": 0.47413
+      },
+      "sentiment_score": 0.386022,
+      "label": "good",
+      "modernbert": {
+        "mentions": 2,
+        "good": 1,
+        "bad": 0,
+        "neutral": 1,
+        "avg_probs": {
+          "positive": 0.522361,
+          "negative": 0.01333,
+          "neutral": 0.464309
+        },
+        "sentiment_score": 0.509032,
+        "label": "good"
+      }
+    },
+    "FCF": {
+      "mentions": 2,
+      "good": 0,
+      "bad": 1,
+      "neutral": 1,
+      "avg_probs": {
+        "positive": 0.035988,
+        "negative": 0.391911,
+        "neutral": 0.5721
+      },
+      "sentiment_score": -0.355923,
+      "label": "bad",
+      "modernbert": {
+        "mentions": 2,
+        "good": 1,
+        "bad": 1,
+        "neutral": 0,
+        "avg_probs": {
+          "positive": 0.435734,
+          "negative": 0.462344,
+          "neutral": 0.101922
+        },
+        "sentiment_score": -0.026611,
+        "label": "good"
+      }
+    },
+    "SLV": {
+      "mentions": 2,
+      "good": 0,
+      "bad": 1,
+      "neutral": 1,
+      "avg_probs": {
+        "positive": 0.134821,
+        "negative": 0.421803,
+        "neutral": 0.443376
+      },
+      "sentiment_score": -0.286982,
+      "label": "bad",
+      "modernbert": {
+        "mentions": 2,
+        "good": 1,
+        "bad": 1,
+        "neutral": 0,
+        "avg_probs": {
+          "positive": 0.51036,
+          "negative": 0.458139,
+          "neutral": 0.031501
+        },
+        "sentiment_score": 0.052221,
+        "label": "good"
+      }
+    },
+    "GAP": {
+      "mentions": 2,
+      "good": 0,
+      "bad": 1,
+      "neutral": 1,
+      "avg_probs": {
+        "positive": 0.103512,
+        "negative": 0.285103,
+        "neutral": 0.611385
+      },
+      "sentiment_score": -0.181591,
+      "label": "bad",
+      "modernbert": {
+        "mentions": 2,
+        "good": 0,
+        "bad": 1,
+        "neutral": 1,
+        "avg_probs": {
+          "positive": 0.022074,
+          "negative": 0.479771,
+          "neutral": 0.498155
+        },
+        "sentiment_score": -0.457698,
+        "label": "bad"
+      }
+    },
+    "SNAP": {
+      "mentions": 2,
+      "good": 0,
+      "bad": 1,
+      "neutral": 1,
+      "avg_probs": {
+        "positive": 0.218325,
+        "negative": 0.442561,
+        "neutral": 0.339114
+      },
+      "sentiment_score": -0.224237,
+      "label": "bad",
+      "modernbert": {
+        "mentions": 2,
+        "good": 2,
+        "bad": 0,
+        "neutral": 0,
+        "avg_probs": {
+          "positive": 0.968444,
+          "negative": 0.020067,
+          "neutral": 0.011489
+        },
+        "sentiment_score": 0.948377,
+        "label": "good"
+      }
+    },
+    "SBET": {
+      "mentions": 1,
+      "good": 1,
+      "bad": 0,
+      "neutral": 0,
+      "avg_probs": {
+        "positive": 0.575754,
+        "negative": 0.05179,
+        "neutral": 0.372456
+      },
+      "sentiment_score": 0.523964,
+      "label": "good",
+      "modernbert": {
+        "mentions": 1,
+        "good": 1,
+        "bad": 0,
+        "neutral": 0,
+        "avg_probs": {
+          "positive": 0.985398,
+          "negative": 0.009639,
+          "neutral": 0.004964
+        },
+        "sentiment_score": 0.975759,
+        "label": "good"
+      }
+    }
+  }
+}

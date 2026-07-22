@@ -1,0 +1,1828 @@
+{
+  "meta": {
+    "source": "1_wsb_posts.jsonl",
+    "top_k_per_day": 3,
+    "lags": [
+      1,
+      7
+    ],
+    "benchmark_inverse": "SPY",
+    "generated_at_utc": "2025-11-16 09:06:10",
+    "signal_rule": "buy if positive>negative; short if negative>positive; ties skipped",
+    "entry_rule": "enter next trading day close after calendar day of posts",
+    "diff_definition": "Diff = stock_strategy + inverse_SPY at same entry (equal notional)",
+    "model": "finbert",
+    "models": {
+      "finbert": "ProsusAI/finbert",
+      "modernbert": "tabularisai/ModernFinBERT"
+    }
+  },
+  "per_trade": [
+    {
+      "date": "2025-11-16",
+      "ticker": "HODL",
+      "mentions": 1,
+      "avg_probs": {
+        "positive": 0.07719571402207548,
+        "negative": 0.05847122343719382,
+        "neutral": 0.8643330625407307
+      },
+      "sentiment_score": 0.01872449058488166,
+      "signal": "buy",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": null,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-15",
+      "ticker": "CSCO",
+      "mentions": 2,
+      "avg_probs": {
+        "positive": 0.6578484079562364,
+        "negative": 0.06984327629442101,
+        "neutral": 0.2723083157493425
+      },
+      "sentiment_score": 0.5880051316618154,
+      "signal": "buy",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": null,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-15",
+      "ticker": "VOYG",
+      "mentions": 2,
+      "avg_probs": {
+        "positive": 0.11500496160227891,
+        "negative": 0.225445876446831,
+        "neutral": 0.6595491619508901
+      },
+      "sentiment_score": -0.1104409148445521,
+      "signal": "short",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": null,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-15",
+      "ticker": "PLTR",
+      "mentions": 3,
+      "avg_probs": {
+        "positive": 0.18112936643846822,
+        "negative": 0.08222278297425245,
+        "neutral": 0.7366478505872793
+      },
+      "sentiment_score": 0.09890658346421577,
+      "signal": "buy",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": null,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-14",
+      "ticker": "MSTR",
+      "mentions": 4,
+      "avg_probs": {
+        "positive": 0.05778856566283801,
+        "negative": 0.25948759694364376,
+        "neutral": 0.6827238373935183
+      },
+      "sentiment_score": -0.20169903128080574,
+      "signal": "short",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": null,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-14",
+      "ticker": "MU",
+      "mentions": 2,
+      "avg_probs": {
+        "positive": 0.0877503724922308,
+        "negative": 0.020145864519328444,
+        "neutral": 0.8921037629884407
+      },
+      "sentiment_score": 0.06760450797290236,
+      "signal": "buy",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": null,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-14",
+      "ticker": "NBIS",
+      "mentions": 2,
+      "avg_probs": {
+        "positive": 0.12266744524560273,
+        "negative": 0.3871224075618418,
+        "neutral": 0.49021014719255546
+      },
+      "sentiment_score": -0.26445496231623905,
+      "signal": "short",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": null,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-13",
+      "ticker": "BULL",
+      "mentions": 5,
+      "avg_probs": {
+        "positive": 0.15721211924213147,
+        "negative": 0.03536443780376509,
+        "neutral": 0.8074234429541034
+      },
+      "sentiment_score": 0.12184768143836638,
+      "signal": "buy",
+      "ret_1d_stock": -0.042175372340481854,
+      "ret_1d_spyInv": 0.00016365894166792128,
+      "ret_1d_diff": -0.04201171339881393,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-13",
+      "ticker": "ESPN",
+      "mentions": 4,
+      "avg_probs": {
+        "positive": 0.011867990872032821,
+        "negative": 0.9736068375692662,
+        "neutral": 0.014525171558700875
+      },
+      "sentiment_score": -0.9617388466972334,
+      "signal": "short",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": -0.00016365894166792128,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-13",
+      "ticker": "TV",
+      "mentions": 5,
+      "avg_probs": {
+        "positive": 0.011867990872032821,
+        "negative": 0.9736068375692662,
+        "neutral": 0.014525171558700875
+      },
+      "sentiment_score": -0.9617388466972334,
+      "signal": "short",
+      "ret_1d_stock": 0.023333311080932617,
+      "ret_1d_spyInv": -0.00016365894166792128,
+      "ret_1d_diff": 0.023169652139264696,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-12",
+      "ticker": "SOFI",
+      "mentions": 5,
+      "avg_probs": {
+        "positive": 0.10354855052092168,
+        "negative": 0.01615351408241855,
+        "neutral": 0.8802979353966597
+      },
+      "sentiment_score": 0.08739503643850313,
+      "signal": "buy",
+      "ret_1d_stock": -0.11859670299294456,
+      "ret_1d_spyInv": 0.016594027882646856,
+      "ret_1d_diff": -0.1020026751102977,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-12",
+      "ticker": "BETR",
+      "mentions": 10,
+      "avg_probs": {
+        "positive": 0.21478724489830747,
+        "negative": 0.011224096493615988,
+        "neutral": 0.7739886586080765
+      },
+      "sentiment_score": 0.20356314840469147,
+      "signal": "buy",
+      "ret_1d_stock": -0.029580797912671986,
+      "ret_1d_spyInv": 0.016594027882646856,
+      "ret_1d_diff": -0.01298677003002513,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-12",
+      "ticker": "AMD",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.36464568574084205,
+        "negative": 0.09187165986024527,
+        "neutral": 0.5434826543989127
+      },
+      "sentiment_score": 0.2727740258805968,
+      "signal": "buy",
+      "ret_1d_stock": -0.04221873118363728,
+      "ret_1d_spyInv": 0.016594027882646856,
+      "ret_1d_diff": -0.025624703300990426,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-11",
+      "ticker": "INL",
+      "mentions": 5,
+      "avg_probs": {
+        "positive": 0.7631344738369101,
+        "negative": 0.008453853365377684,
+        "neutral": 0.22841167279771213
+      },
+      "sentiment_score": 0.7546806204715324,
+      "signal": "buy",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": -0.0005563761095350728,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-11",
+      "ticker": "APLD",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.012541339735786597,
+        "negative": 0.9273465966691522,
+        "neutral": 0.06011206359506127
+      },
+      "sentiment_score": -0.9148052569333656,
+      "signal": "short",
+      "ret_1d_stock": 0.07560377565574206,
+      "ret_1d_spyInv": 0.0005563761095350728,
+      "ret_1d_diff": 0.07616015176527713,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-11",
+      "ticker": "CRWV",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.012541339735786597,
+        "negative": 0.9273465966691522,
+        "neutral": 0.06011206359506127
+      },
+      "sentiment_score": -0.9148052569333656,
+      "signal": "short",
+      "ret_1d_stock": 0.03348794099911834,
+      "ret_1d_spyInv": 0.0005563761095350728,
+      "ret_1d_diff": 0.03404431710865341,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-10",
+      "ticker": "ADBE",
+      "mentions": 4,
+      "avg_probs": {
+        "positive": 0.10005554556846619,
+        "negative": 0.11007693409919739,
+        "neutral": 0.7898675203323364
+      },
+      "sentiment_score": -0.010021388530731201,
+      "signal": "short",
+      "ret_1d_stock": -0.013288718370319641,
+      "ret_1d_spyInv": 0.0022892661907207845,
+      "ret_1d_diff": -0.010999452179598856,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-10",
+      "ticker": "TSMC",
+      "mentions": 7,
+      "avg_probs": {
+        "positive": 0.3615158139660166,
+        "negative": 0.6157426134838099,
+        "neutral": 0.022741572550173565
+      },
+      "sentiment_score": -0.25422679951779326,
+      "signal": "short",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": 0.0022892661907207845,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-10",
+      "ticker": "BEAM",
+      "mentions": 4,
+      "avg_probs": {
+        "positive": 0.12281922009219014,
+        "negative": 0.013574529995470605,
+        "neutral": 0.8636062499123393
+      },
+      "sentiment_score": 0.10924469009671953,
+      "signal": "buy",
+      "ret_1d_stock": 0.0383371795995624,
+      "ret_1d_spyInv": -0.0022892661907207845,
+      "ret_1d_diff": 0.036047913408841614,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-09",
+      "ticker": "AML",
+      "mentions": 10,
+      "avg_probs": {
+        "positive": 0.47001711847308425,
+        "negative": 0.009433212022293695,
+        "neutral": 0.5205496695046221
+      },
+      "sentiment_score": 0.46058390645079056,
+      "signal": "buy",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": -0.0022892661907207845,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-09",
+      "ticker": "ASH",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.4700171184730842,
+        "negative": 0.009433212022293693,
+        "neutral": 0.5205496695046222
+      },
+      "sentiment_score": 0.4605839064507905,
+      "signal": "buy",
+      "ret_1d_stock": 0.0034075362942949106,
+      "ret_1d_spyInv": -0.0022892661907207845,
+      "ret_1d_diff": 0.001118270103574126,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-09",
+      "ticker": "FDA",
+      "mentions": 5,
+      "avg_probs": {
+        "positive": 0.47001711847308425,
+        "negative": 0.009433212022293695,
+        "neutral": 0.5205496695046221
+      },
+      "sentiment_score": 0.46058390645079056,
+      "signal": "buy",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": -0.0022892661907207845,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-08",
+      "ticker": "BNPL",
+      "mentions": 9,
+      "avg_probs": {
+        "positive": 0.6711659081417221,
+        "negative": 0.01497646343085733,
+        "neutral": 0.31385762842742054
+      },
+      "sentiment_score": 0.6561894447108647,
+      "signal": "buy",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": -0.0022892661907207845,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-08",
+      "ticker": "HOG",
+      "mentions": 4,
+      "avg_probs": {
+        "positive": 0.1860573645251204,
+        "negative": 0.047315718153587524,
+        "neutral": 0.7666269173212921
+      },
+      "sentiment_score": 0.13874164637153286,
+      "signal": "buy",
+      "ret_1d_stock": 0.0035657746990502837,
+      "ret_1d_spyInv": -0.0022892661907207845,
+      "ret_1d_diff": 0.0012765085083294991,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-08",
+      "ticker": "NICE",
+      "mentions": 4,
+      "avg_probs": {
+        "positive": 0.1860573645251204,
+        "negative": 0.047315718153587524,
+        "neutral": 0.7666269173212921
+      },
+      "sentiment_score": 0.13874164637153286,
+      "signal": "buy",
+      "ret_1d_stock": -0.01734646946766827,
+      "ret_1d_spyInv": -0.0022892661907207845,
+      "ret_1d_diff": -0.019635735658389053,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-07",
+      "ticker": "GOOGL",
+      "mentions": 4,
+      "avg_probs": {
+        "positive": 0.5791174521302779,
+        "negative": 0.012831461997472447,
+        "neutral": 0.4080510858722497
+      },
+      "sentiment_score": 0.5662859901328055,
+      "signal": "buy",
+      "ret_1d_stock": 0.040418965226070025,
+      "ret_1d_spyInv": -0.01560432239211762,
+      "ret_1d_diff": 0.024814642833952405,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-07",
+      "ticker": "IREN",
+      "mentions": 13,
+      "avg_probs": {
+        "positive": 0.43132877349853516,
+        "negative": 0.20864993333816528,
+        "neutral": 0.36002129316329956
+      },
+      "sentiment_score": 0.22267884016036987,
+      "signal": "buy",
+      "ret_1d_stock": -0.035428067671187335,
+      "ret_1d_spyInv": -0.01560432239211762,
+      "ret_1d_diff": -0.051032390063304955,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-07",
+      "ticker": "SNAP",
+      "mentions": 5,
+      "avg_probs": {
+        "positive": 0.12476297430747516,
+        "negative": 0.026554908370673876,
+        "neutral": 0.8486821173218511
+      },
+      "sentiment_score": 0.09820806593680129,
+      "signal": "buy",
+      "ret_1d_stock": 0.058465230207802366,
+      "ret_1d_spyInv": -0.01560432239211762,
+      "ret_1d_diff": 0.042860907815684746,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-06",
+      "ticker": "NVDA",
+      "mentions": 4,
+      "avg_probs": {
+        "positive": 0.07734194570799051,
+        "negative": 0.06318194560368237,
+        "neutral": 0.8594761086883271
+      },
+      "sentiment_score": 0.014160000104308137,
+      "signal": "buy",
+      "ret_1d_stock": 0.000372139859359244,
+      "ret_1d_spyInv": -0.0009845789961884233,
+      "ret_1d_diff": -0.0006124391368291793,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-06",
+      "ticker": "DNUT",
+      "mentions": 8,
+      "avg_probs": {
+        "positive": 0.03819059938866422,
+        "negative": 0.11294556367045058,
+        "neutral": 0.8488638369408852
+      },
+      "sentiment_score": -0.07475496428178637,
+      "signal": "short",
+      "ret_1d_stock": -0.06393855654566005,
+      "ret_1d_spyInv": 0.0009845789961884233,
+      "ret_1d_diff": -0.06295397754947163,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-06",
+      "ticker": "GOOGL",
+      "mentions": 4,
+      "avg_probs": {
+        "positive": 0.07734194570799051,
+        "negative": 0.06318194560368237,
+        "neutral": 0.8594761086883271
+      },
+      "sentiment_score": 0.014160000104308137,
+      "signal": "buy",
+      "ret_1d_stock": -0.02079021396921643,
+      "ret_1d_spyInv": -0.0009845789961884233,
+      "ret_1d_diff": -0.021774792965404854,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": null,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-05",
+      "ticker": "ENPH",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.05439785637253893,
+        "negative": 0.8859815828571881,
+        "neutral": 0.05962056077027294
+      },
+      "sentiment_score": -0.8315837264846492,
+      "signal": "short",
+      "ret_1d_stock": 0.03198759820623931,
+      "ret_1d_spyInv": -0.010729388925125316,
+      "ret_1d_diff": 0.021258209281113993,
+      "ret_7d_stock": 0.10931678181247162,
+      "ret_7d_spyInv": -0.008338534596000868,
+      "ret_7d_diff": 0.10097824721647075
+    },
+    {
+      "date": "2025-11-05",
+      "ticker": "TE",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.32495890440454395,
+        "negative": 0.018586572993913673,
+        "neutral": 0.6564545226015425
+      },
+      "sentiment_score": 0.30637233141063025,
+      "signal": "buy",
+      "ret_1d_stock": -0.100244516023127,
+      "ret_1d_spyInv": 0.010729388925125316,
+      "ret_1d_diff": -0.08951512709800169,
+      "ret_7d_stock": -0.17848416387714994,
+      "ret_7d_spyInv": 0.008338534596000868,
+      "ret_7d_diff": -0.17014562928114907
+    },
+    {
+      "date": "2025-11-05",
+      "ticker": "SEZL",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.04902159313064233,
+        "negative": 0.32934650042623653,
+        "neutral": 0.6216319064431212
+      },
+      "sentiment_score": -0.28032490729559423,
+      "signal": "short",
+      "ret_1d_stock": 0.12467921994767095,
+      "ret_1d_spyInv": -0.010729388925125316,
+      "ret_1d_diff": 0.11394983102254563,
+      "ret_7d_stock": 0.21298114128832546,
+      "ret_7d_spyInv": -0.008338534596000868,
+      "ret_7d_diff": 0.2046426066923246
+    },
+    {
+      "date": "2025-11-04",
+      "ticker": "SQ",
+      "mentions": 4,
+      "avg_probs": {
+        "positive": 0.0369076906835804,
+        "negative": 0.028766098720593034,
+        "neutral": 0.9343262105958265
+      },
+      "sentiment_score": 0.008141591962987367,
+      "signal": "buy",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": -0.0034654743340312155,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": 0.004739073889744816,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-04",
+      "ticker": "JOBY",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.032676752778428624,
+        "negative": 0.4509811418167544,
+        "neutral": 0.5163421054048171
+      },
+      "sentiment_score": -0.4183043890383258,
+      "signal": "short",
+      "ret_1d_stock": -0.016260146842582035,
+      "ret_1d_spyInv": 0.0034654743340312155,
+      "ret_1d_diff": -0.01279467250855082,
+      "ret_7d_stock": -0.002032502202302666,
+      "ret_7d_spyInv": -0.004739073889744816,
+      "ret_7d_diff": -0.006771576092047482
+    },
+    {
+      "date": "2025-11-04",
+      "ticker": "TOST",
+      "mentions": 5,
+      "avg_probs": {
+        "positive": 0.0369076906835804,
+        "negative": 0.028766098720593037,
+        "neutral": 0.9343262105958265
+      },
+      "sentiment_score": 0.008141591962987364,
+      "signal": "buy",
+      "ret_1d_stock": 0.09483729309762423,
+      "ret_1d_spyInv": -0.0034654743340312155,
+      "ret_1d_diff": 0.09137181876359302,
+      "ret_7d_stock": 0.030022438640529225,
+      "ret_7d_spyInv": 0.004739073889744816,
+      "ret_7d_diff": 0.03476151253027404
+    },
+    {
+      "date": "2025-11-03",
+      "ticker": "KVUE",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.09046699241499591,
+        "negative": 0.05787590232306573,
+        "neutral": 0.8516571052619383
+      },
+      "sentiment_score": 0.03259109009193018,
+      "signal": "buy",
+      "ret_1d_stock": -0.01053281668842354,
+      "ret_1d_spyInv": 0.011853596017736279,
+      "ret_1d_diff": 0.001320779329312738,
+      "ret_7d_stock": 0.04584826688975219,
+      "ret_7d_spyInv": -5.850385719052831e-05,
+      "ret_7d_diff": 0.04578976303256166
+    },
+    {
+      "date": "2025-11-03",
+      "ticker": "TSLA",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.12435210746876559,
+        "negative": 0.32151987617405514,
+        "neutral": 0.5541280163571792
+      },
+      "sentiment_score": -0.19716776870528957,
+      "signal": "short",
+      "ret_1d_stock": 0.05147636612701911,
+      "ret_1d_spyInv": -0.011853596017736279,
+      "ret_1d_diff": 0.039622770109282834,
+      "ret_7d_stock": 0.08064135065744704,
+      "ret_7d_spyInv": 5.850385719052831e-05,
+      "ret_7d_diff": 0.08069985451463757
+    },
+    {
+      "date": "2025-11-03",
+      "ticker": "KMB",
+      "mentions": 16,
+      "avg_probs": {
+        "positive": 0.09046699241499591,
+        "negative": 0.057875902323065734,
+        "neutral": 0.8516571052619384
+      },
+      "sentiment_score": 0.032591090091930175,
+      "signal": "buy",
+      "ret_1d_stock": -0.01593817646349238,
+      "ret_1d_spyInv": 0.011853596017736279,
+      "ret_1d_diff": -0.004084580445756103,
+      "ret_7d_stock": 0.01808943154630538,
+      "ret_7d_spyInv": -5.850385719052831e-05,
+      "ret_7d_diff": 0.01803092768911485
+    },
+    {
+      "date": "2025-11-02",
+      "ticker": "LNG",
+      "mentions": 10,
+      "avg_probs": {
+        "positive": 0.07631643514495377,
+        "negative": 0.06303172887282149,
+        "neutral": 0.8606518359822248
+      },
+      "sentiment_score": 0.013284706272132282,
+      "signal": "buy",
+      "ret_1d_stock": -0.013644393954257539,
+      "ret_1d_spyInv": 0.011853596017736279,
+      "ret_1d_diff": -0.00179079793652126,
+      "ret_7d_stock": 0.02152214775211614,
+      "ret_7d_spyInv": -5.850385719052831e-05,
+      "ret_7d_diff": 0.02146364389492561
+    },
+    {
+      "date": "2025-11-02",
+      "ticker": "POET",
+      "mentions": 17,
+      "avg_probs": {
+        "positive": 0.029323496579904032,
+        "negative": 0.0729743854621288,
+        "neutral": 0.8977021179579672
+      },
+      "sentiment_score": -0.043650888882224764,
+      "signal": "short",
+      "ret_1d_stock": 0.09848486435752735,
+      "ret_1d_spyInv": -0.011853596017736279,
+      "ret_1d_diff": 0.08663126833979107,
+      "ret_7d_stock": 0.23484844489312096,
+      "ret_7d_spyInv": 5.850385719052831e-05,
+      "ret_7d_diff": 0.23490694875031148
+    },
+    {
+      "date": "2025-11-02",
+      "ticker": "META",
+      "mentions": 5,
+      "avg_probs": {
+        "positive": 0.32807498799229096,
+        "negative": 0.07640756722582777,
+        "neutral": 0.5955174447818813
+      },
+      "sentiment_score": 0.2516674207664632,
+      "signal": "buy",
+      "ret_1d_stock": -0.016292694626779736,
+      "ret_1d_spyInv": 0.011853596017736279,
+      "ret_1d_diff": -0.004439098609043457,
+      "ret_7d_stock": -0.045004800329548345,
+      "ret_7d_spyInv": -5.850385719052831e-05,
+      "ret_7d_diff": -0.04506330418673887
+    },
+    {
+      "date": "2025-11-01",
+      "ticker": "HPC",
+      "mentions": 2,
+      "avg_probs": {
+        "positive": 0.936852921232361,
+        "negative": 0.014294070005852654,
+        "neutral": 0.04885300876178638
+      },
+      "sentiment_score": 0.9225588512265083,
+      "signal": "buy",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": 0.011853596017736279,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": -5.850385719052831e-05,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-11-01",
+      "ticker": "RIOT",
+      "mentions": 4,
+      "avg_probs": {
+        "positive": 0.936852921232361,
+        "negative": 0.014294070005852654,
+        "neutral": 0.04885300876178638
+      },
+      "sentiment_score": 0.9225588512265083,
+      "signal": "buy",
+      "ret_1d_stock": -0.06973936982193263,
+      "ret_1d_spyInv": 0.011853596017736279,
+      "ret_1d_diff": -0.05788577380419635,
+      "ret_7d_stock": -0.25386097729343726,
+      "ret_7d_spyInv": -5.850385719052831e-05,
+      "ret_7d_diff": -0.2539194811506278
+    },
+    {
+      "date": "2025-11-01",
+      "ticker": "META",
+      "mentions": 7,
+      "avg_probs": {
+        "positive": 0.3014977822187383,
+        "negative": 0.352279838648987,
+        "neutral": 0.3462223791322746
+      },
+      "sentiment_score": -0.05078205643024869,
+      "signal": "short",
+      "ret_1d_stock": 0.016292694626779736,
+      "ret_1d_spyInv": -0.011853596017736279,
+      "ret_1d_diff": 0.004439098609043457,
+      "ret_7d_stock": 0.045004800329548345,
+      "ret_7d_spyInv": 5.850385719052831e-05,
+      "ret_7d_diff": 0.04506330418673887
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "XETR",
+      "mentions": 10,
+      "avg_probs": {
+        "positive": 0.04574650662381967,
+        "negative": 0.19454530461267544,
+        "neutral": 0.7597081887635049
+      },
+      "sentiment_score": -0.14879879798885576,
+      "signal": "short",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": 0.0018767107020742912,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": 0.0013781814573072815,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "META",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.1000821681729175,
+        "negative": 0.1815300787730104,
+        "neutral": 0.7183877530540722
+      },
+      "sentiment_score": -0.08144791060009289,
+      "signal": "short",
+      "ret_1d_stock": 0.016410818252388326,
+      "ret_1d_spyInv": 0.0018767107020742912,
+      "ret_1d_diff": 0.018287528954462617,
+      "ret_7d_stock": 0.03280629181310801,
+      "ret_7d_spyInv": 0.0013781814573072815,
+      "ret_7d_diff": 0.034184473270415294
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "AMZN",
+      "mentions": 7,
+      "avg_probs": {
+        "positive": 0.1929453262954016,
+        "negative": 0.024773174998397124,
+        "neutral": 0.7822814987062012
+      },
+      "sentiment_score": 0.16817215129700447,
+      "signal": "buy",
+      "ret_1d_stock": 0.04004585509136338,
+      "ret_1d_spyInv": -0.0018767107020742912,
+      "ret_1d_diff": 0.03816914438928909,
+      "ret_7d_stock": 0.019982003351160404,
+      "ret_7d_spyInv": -0.0013781814573072815,
+      "ret_7d_diff": 0.018603821893853123
+    },
+    {
+      "date": "2025-10-30",
+      "ticker": "META",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.11283131667018272,
+        "negative": 0.2221215780451835,
+        "neutral": 0.6650471052846337
+      },
+      "sentiment_score": -0.1092902613750008,
+      "signal": "short",
+      "ret_1d_stock": 0.027188014334795785,
+      "ret_1d_spyInv": 0.0032802030105936186,
+      "ret_1d_diff": 0.030468217345389403,
+      "ret_7d_stock": 0.05208030738561409,
+      "ret_7d_spyInv": 0.0023682175118633353,
+      "ret_7d_diff": 0.054448524897477424
+    },
+    {
+      "date": "2025-10-30",
+      "ticker": "PXED",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.10865490583778904,
+        "negative": 0.020698820157673294,
+        "neutral": 0.8706462740045376
+      },
+      "sentiment_score": 0.08795608568011574,
+      "signal": "buy",
+      "ret_1d_stock": 0.01734584453217969,
+      "ret_1d_spyInv": -0.0032802030105936186,
+      "ret_1d_diff": 0.01406564152158607,
+      "ret_7d_stock": -0.09251103079800904,
+      "ret_7d_spyInv": -0.0023682175118633353,
+      "ret_7d_diff": -0.09487924830987238
+    },
+    {
+      "date": "2025-10-30",
+      "ticker": "AMZN",
+      "mentions": 14,
+      "avg_probs": {
+        "positive": 0.16257294562451438,
+        "negative": 0.03629151922039229,
+        "neutral": 0.8011355351550933
+      },
+      "sentiment_score": 0.1262814264041221,
+      "signal": "buy",
+      "ret_1d_stock": 0.09584492754129248,
+      "ret_1d_spyInv": -0.0032802030105936186,
+      "ret_1d_diff": 0.09256472453069886,
+      "ret_7d_stock": 0.11460106441795692,
+      "ret_7d_spyInv": -0.0023682175118633353,
+      "ret_7d_diff": 0.11223284690609359
+    },
+    {
+      "date": "2025-10-29",
+      "ticker": "CPO",
+      "mentions": 19,
+      "avg_probs": {
+        "positive": 0.199720637126196,
+        "negative": 0.009853282998427467,
+        "neutral": 0.7904260798753764
+      },
+      "sentiment_score": 0.18986735412776853,
+      "signal": "buy",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": 0.010998119550020391,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": 0.023887521778608423,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-10-29",
+      "ticker": "QNC",
+      "mentions": 8,
+      "avg_probs": {
+        "positive": 0.05503546713091833,
+        "negative": 0.030604621014967835,
+        "neutral": 0.9143599118541138
+      },
+      "sentiment_score": 0.024430846115950495,
+      "signal": "buy",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": 0.010998119550020391,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": 0.023887521778608423,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-10-29",
+      "ticker": "OCS",
+      "mentions": 13,
+      "avg_probs": {
+        "positive": 0.19972063712619598,
+        "negative": 0.009853282998427469,
+        "neutral": 0.7904260798753764
+      },
+      "sentiment_score": 0.1898673541277685,
+      "signal": "buy",
+      "ret_1d_stock": -0.06774937986827523,
+      "ret_1d_spyInv": 0.010998119550020391,
+      "ret_1d_diff": -0.05675126031825484,
+      "ret_7d_stock": -0.10765660217910389,
+      "ret_7d_spyInv": 0.023887521778608423,
+      "ret_7d_diff": -0.08376908040049547
+    },
+    {
+      "date": "2025-10-28",
+      "ticker": "ONDS",
+      "mentions": 28,
+      "avg_probs": {
+        "positive": 0.07446824977212867,
+        "negative": 0.02703631850447486,
+        "neutral": 0.8984954317233965
+      },
+      "sentiment_score": 0.047431931267653805,
+      "signal": "buy",
+      "ret_1d_stock": -0.005891010615280079,
+      "ret_1d_spyInv": -0.00048033227231458753,
+      "ret_1d_diff": -0.0063713428875946665,
+      "ret_7d_stock": -0.22680411936744005,
+      "ret_7d_spyInv": 0.02437923916327489,
+      "ret_7d_diff": -0.20242488020416516
+    },
+    {
+      "date": "2025-10-28",
+      "ticker": "UMAC",
+      "mentions": 8,
+      "avg_probs": {
+        "positive": 0.07446824977212867,
+        "negative": 0.027036318504474865,
+        "neutral": 0.8984954317233965
+      },
+      "sentiment_score": 0.0474319312676538,
+      "signal": "buy",
+      "ret_1d_stock": 0.1349035944876127,
+      "ret_1d_spyInv": -0.00048033227231458753,
+      "ret_1d_diff": 0.1344232622152981,
+      "ret_7d_stock": -0.23269094758194897,
+      "ret_7d_spyInv": 0.02437923916327489,
+      "ret_7d_diff": -0.20831170841867408
+    },
+    {
+      "date": "2025-10-28",
+      "ticker": "RBLX",
+      "mentions": 7,
+      "avg_probs": {
+        "positive": 0.16003625571835803,
+        "negative": 0.05603997576355862,
+        "neutral": 0.7839237685180834
+      },
+      "sentiment_score": 0.1039962799547994,
+      "signal": "buy",
+      "ret_1d_stock": 0.01533559257319106,
+      "ret_1d_spyInv": -0.00048033227231458753,
+      "ret_1d_diff": 0.014855260300876472,
+      "ret_7d_stock": -0.23109628119728443,
+      "ret_7d_spyInv": 0.02437923916327489,
+      "ret_7d_diff": -0.20671704203400953
+    },
+    {
+      "date": "2025-10-27",
+      "ticker": "NBIS",
+      "mentions": 7,
+      "avg_probs": {
+        "positive": 0.09739185917881688,
+        "negative": 0.04026172528873952,
+        "neutral": 0.8623464155324437
+      },
+      "sentiment_score": 0.05713013389007736,
+      "signal": "buy",
+      "ret_1d_stock": -0.02870125540430646,
+      "ret_1d_spyInv": -0.002656014462314449,
+      "ret_1d_diff": -0.03135726986662091,
+      "ret_7d_stock": -0.06720880399159124,
+      "ret_7d_spyInv": 0.011178526142222478,
+      "ret_7d_diff": -0.05603027784936876
+    },
+    {
+      "date": "2025-10-27",
+      "ticker": "ALGN",
+      "mentions": 7,
+      "avg_probs": {
+        "positive": 0.26168042440794276,
+        "negative": 0.04582264593581363,
+        "neutral": 0.6924969296562435
+      },
+      "sentiment_score": 0.2158577784721291,
+      "signal": "buy",
+      "ret_1d_stock": -0.018503461996108417,
+      "ret_1d_spyInv": -0.002656014462314449,
+      "ret_1d_diff": -0.021159476458422866,
+      "ret_7d_stock": 0.011500279303906735,
+      "ret_7d_spyInv": 0.011178526142222478,
+      "ret_7d_diff": 0.022678805446129213
+    },
+    {
+      "date": "2025-10-27",
+      "ticker": "AMD",
+      "mentions": 13,
+      "avg_probs": {
+        "positive": 0.35076305580057937,
+        "negative": 0.07499806769300074,
+        "neutral": 0.5742388765064199
+      },
+      "sentiment_score": 0.27576498810757866,
+      "signal": "buy",
+      "ret_1d_stock": -0.006392743005619872,
+      "ret_1d_spyInv": -0.002656014462314449,
+      "ret_1d_diff": -0.00904875746793432,
+      "ret_7d_stock": -0.012862582057047045,
+      "ret_7d_spyInv": 0.011178526142222478,
+      "ret_7d_diff": -0.001684055914824567
+    },
+    {
+      "date": "2025-10-26",
+      "ticker": "PATH",
+      "mentions": 8,
+      "avg_probs": {
+        "positive": 0.5255677523832404,
+        "negative": 0.01928851316274472,
+        "neutral": 0.45514373445401485
+      },
+      "sentiment_score": 0.5062792392204957,
+      "signal": "buy",
+      "ret_1d_stock": -0.07073028093195322,
+      "ret_1d_spyInv": -0.002656014462314449,
+      "ret_1d_diff": -0.07338629539426766,
+      "ret_7d_stock": -0.16331220808461389,
+      "ret_7d_spyInv": 0.011178526142222478,
+      "ret_7d_diff": -0.1521336819423914
+    },
+    {
+      "date": "2025-10-26",
+      "ticker": "RPA",
+      "mentions": 3,
+      "avg_probs": {
+        "positive": 0.5255677523832404,
+        "negative": 0.01928851316274472,
+        "neutral": 0.45514373445401485
+      },
+      "sentiment_score": 0.5062792392204957,
+      "signal": "buy",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": -0.002656014462314449,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": 0.011178526142222478,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-10-26",
+      "ticker": "CAGR",
+      "mentions": 3,
+      "avg_probs": {
+        "positive": 0.5255677523832404,
+        "negative": 0.01928851316274472,
+        "neutral": 0.45514373445401485
+      },
+      "sentiment_score": 0.5062792392204957,
+      "signal": "buy",
+      "ret_1d_stock": 0.0,
+      "ret_1d_spyInv": -0.002656014462314449,
+      "ret_1d_diff": -0.002656014462314449,
+      "ret_7d_stock": 0.0,
+      "ret_7d_spyInv": 0.011178526142222478,
+      "ret_7d_diff": 0.011178526142222478
+    },
+    {
+      "date": "2025-10-25",
+      "ticker": "QUBT",
+      "mentions": 15,
+      "avg_probs": {
+        "positive": 0.041370484335011566,
+        "negative": 0.7865809788242709,
+        "neutral": 0.17204853684071728
+      },
+      "sentiment_score": -0.7452104944892594,
+      "signal": "short",
+      "ret_1d_stock": 0.05152674337516372,
+      "ret_1d_spyInv": 0.002656014462314449,
+      "ret_1d_diff": 0.05418275783747817,
+      "ret_7d_stock": 0.09732828630127555,
+      "ret_7d_spyInv": -0.011178526142222478,
+      "ret_7d_diff": 0.08614976015905307
+    },
+    {
+      "date": "2025-10-25",
+      "ticker": "TM",
+      "mentions": 10,
+      "avg_probs": {
+        "positive": 0.8675481291080371,
+        "negative": 0.10416418566207293,
+        "neutral": 0.02828768522988988
+      },
+      "sentiment_score": 0.7633839434459642,
+      "signal": "buy",
+      "ret_1d_stock": 0.009654929073105611,
+      "ret_1d_spyInv": -0.002656014462314449,
+      "ret_1d_diff": 0.006998914610791163,
+      "ret_7d_stock": -0.04813118853582288,
+      "ret_7d_spyInv": 0.011178526142222478,
+      "ret_7d_diff": -0.0369526623936004
+    },
+    {
+      "date": "2025-10-25",
+      "ticker": "DIRAC",
+      "mentions": 7,
+      "avg_probs": {
+        "positive": 0.041370484335011566,
+        "negative": 0.7865809788242711,
+        "neutral": 0.17204853684071722
+      },
+      "sentiment_score": -0.7452104944892596,
+      "signal": "short",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": 0.002656014462314449,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": -0.011178526142222478,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-10-24",
+      "ticker": "RTX",
+      "mentions": 8,
+      "avg_probs": {
+        "positive": 0.03293066930217551,
+        "negative": 0.07780955189714903,
+        "neutral": 0.8892597788006754
+      },
+      "sentiment_score": -0.04487888259497352,
+      "signal": "short",
+      "ret_1d_stock": -0.0033026119050503233,
+      "ret_1d_spyInv": 0.011797696913067535,
+      "ret_1d_diff": 0.008495085008017211,
+      "ret_7d_stock": 0.01701647573463838,
+      "ret_7d_spyInv": -0.002967899247877437,
+      "ret_7d_diff": 0.014048576486760944
+    },
+    {
+      "date": "2025-10-24",
+      "ticker": "GOOGL",
+      "mentions": 9,
+      "avg_probs": {
+        "positive": 0.27964454103525693,
+        "negative": 0.02010788991564967,
+        "neutral": 0.7002475690490934
+      },
+      "sentiment_score": 0.2595366511196073,
+      "signal": "buy",
+      "ret_1d_stock": 0.03597251116846789,
+      "ret_1d_spyInv": -0.011797696913067535,
+      "ret_1d_diff": 0.024174814255400356,
+      "ret_7d_stock": 0.06779006697030043,
+      "ret_7d_spyInv": 0.002967899247877437,
+      "ret_7d_diff": 0.07075796621817787
+    },
+    {
+      "date": "2025-10-24",
+      "ticker": "AMZN",
+      "mentions": 8,
+      "avg_probs": {
+        "positive": 0.13121770870453864,
+        "negative": 0.03688681216575629,
+        "neutral": 0.8318954791297051
+      },
+      "sentiment_score": 0.09433089653878235,
+      "signal": "buy",
+      "ret_1d_stock": 0.012309863182682124,
+      "ret_1d_spyInv": -0.011797696913067535,
+      "ret_1d_diff": 0.000512166269614589,
+      "ret_7d_stock": 0.11199322001000822,
+      "ret_7d_spyInv": 0.002967899247877437,
+      "ret_7d_diff": 0.11496111925788566
+    },
+    {
+      "date": "2025-10-23",
+      "ticker": "GRAB",
+      "mentions": 21,
+      "avg_probs": {
+        "positive": 0.27011940134800405,
+        "negative": 0.013023873912392871,
+        "neutral": 0.7168567247396032
+      },
+      "sentiment_score": 0.2570955274356112,
+      "signal": "buy",
+      "ret_1d_stock": 0.02272729356805847,
+      "ret_1d_spyInv": -0.008172546972973871,
+      "ret_1d_diff": 0.0145547465950846,
+      "ret_7d_stock": 0.06118888012371748,
+      "ret_7d_spyInv": -0.017238324582441233,
+      "ret_7d_diff": 0.04395055554127625
+    },
+    {
+      "date": "2025-10-23",
+      "ticker": "INTC",
+      "mentions": 24,
+      "avg_probs": {
+        "positive": 0.08420508292164591,
+        "negative": 0.20112015157103424,
+        "neutral": 0.7146747655073198
+      },
+      "sentiment_score": -0.11691506864938833,
+      "signal": "short",
+      "ret_1d_stock": -0.0031446261101832906,
+      "ret_1d_spyInv": 0.008172546972973871,
+      "ret_1d_diff": 0.00502792086279058,
+      "ret_7d_stock": -0.035115308122276145,
+      "ret_7d_spyInv": 0.017238324582441233,
+      "ret_7d_diff": -0.017876983539834912
+    },
+    {
+      "date": "2025-10-23",
+      "ticker": "NVDA",
+      "mentions": 11,
+      "avg_probs": {
+        "positive": 0.0842050829216459,
+        "negative": 0.20112015157103427,
+        "neutral": 0.7146747655073199
+      },
+      "sentiment_score": -0.11691506864938837,
+      "signal": "short",
+      "ret_1d_stock": -0.02250763483915863,
+      "ret_1d_spyInv": 0.008172546972973871,
+      "ret_1d_diff": -0.01433508786618476,
+      "ret_7d_stock": -0.13570487880839388,
+      "ret_7d_spyInv": 0.017238324582441233,
+      "ret_7d_diff": -0.11846655422595265
+    },
+    {
+      "date": "2025-10-22",
+      "ticker": "FMCSA",
+      "mentions": 5,
+      "avg_probs": {
+        "positive": 0.03639758127770659,
+        "negative": 0.12097820300163264,
+        "neutral": 0.8426242157206609
+      },
+      "sentiment_score": -0.08458062172392605,
+      "signal": "short",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": 0.005929952148911788,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": 0.021353713726101287,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-10-22",
+      "ticker": "TSMC",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.04179494051788046,
+        "negative": 0.10022320523691768,
+        "neutral": 0.8579818542452017
+      },
+      "sentiment_score": -0.05842826471903721,
+      "signal": "short",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": 0.005929952148911788,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": 0.021353713726101287,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-10-22",
+      "ticker": "BYND",
+      "mentions": 18,
+      "avg_probs": {
+        "positive": 0.13425400035078824,
+        "negative": 0.12208957095724829,
+        "neutral": 0.7436564286919636
+      },
+      "sentiment_score": 0.012164429393539955,
+      "signal": "buy",
+      "ret_1d_stock": -0.2067039176835197,
+      "ret_1d_spyInv": -0.005929952148911788,
+      "ret_1d_diff": -0.2126338698324315,
+      "ret_7d_stock": -0.5377094953464422,
+      "ret_7d_spyInv": -0.021353713726101287,
+      "ret_7d_diff": -0.5590632090725435
+    },
+    {
+      "date": "2025-10-21",
+      "ticker": "APLD",
+      "mentions": 3,
+      "avg_probs": {
+        "positive": 0.20006746649943188,
+        "negative": 0.5093150886689153,
+        "neutral": 0.2906174448316528
+      },
+      "sentiment_score": -0.3092476221694834,
+      "signal": "short",
+      "ret_1d_stock": 0.059004303081557796,
+      "ret_1d_spyInv": -0.005198930936866852,
+      "ret_1d_diff": 0.053805372144690944,
+      "ret_7d_stock": -0.04333127866444797,
+      "ret_7d_spyInv": 0.012721833100496793,
+      "ret_7d_diff": -0.030609445563951176
+    },
+    {
+      "date": "2025-10-21",
+      "ticker": "ACHR",
+      "mentions": 10,
+      "avg_probs": {
+        "positive": 0.1184830762737388,
+        "negative": 0.015445379795569137,
+        "neutral": 0.8660715439306921
+      },
+      "sentiment_score": 0.10303769647816967,
+      "signal": "buy",
+      "ret_1d_stock": -0.048203347773015826,
+      "ret_1d_spyInv": 0.005198930936866852,
+      "ret_1d_diff": -0.04300441683614897,
+      "ret_7d_stock": -0.039439072329803815,
+      "ret_7d_spyInv": -0.012721833100496793,
+      "ret_7d_diff": -0.05216090543030061
+    },
+    {
+      "date": "2025-10-21",
+      "ticker": "AMZN",
+      "mentions": 3,
+      "avg_probs": {
+        "positive": 0.08883981733009623,
+        "negative": 0.09370898868033822,
+        "neutral": 0.8174511939895656
+      },
+      "sentiment_score": -0.004869171350241994,
+      "signal": "short",
+      "ret_1d_stock": 0.018375903497213075,
+      "ret_1d_spyInv": -0.005198930936866852,
+      "ret_1d_diff": 0.013176972560346223,
+      "ret_7d_stock": -0.003738241839472023,
+      "ret_7d_spyInv": 0.012721833100496793,
+      "ret_7d_diff": 0.00898359126102477
+    },
+    {
+      "date": "2025-10-20",
+      "ticker": "GLXY",
+      "mentions": 5,
+      "avg_probs": {
+        "positive": 0.21799106895923615,
+        "negative": 0.03428731858730316,
+        "neutral": 0.7477216124534607
+      },
+      "sentiment_score": 0.18370375037193298,
+      "signal": "buy",
+      "ret_1d_stock": 0.08095835967061804,
+      "ret_1d_spyInv": 1.4911017141350236e-05,
+      "ret_1d_diff": 0.08097327068775939,
+      "ret_7d_stock": -0.081210620347681,
+      "ret_7d_spyInv": -0.02396845992559582,
+      "ret_7d_diff": -0.10517908027327683
+    },
+    {
+      "date": "2025-10-20",
+      "ticker": "JBLU",
+      "mentions": 12,
+      "avg_probs": {
+        "positive": 0.537599814033504,
+        "negative": 0.3595650872490947,
+        "neutral": 0.10283509871740115
+      },
+      "sentiment_score": 0.1780347267844093,
+      "signal": "buy",
+      "ret_1d_stock": -0.002141376599242406,
+      "ret_1d_spyInv": 1.4911017141350236e-05,
+      "ret_1d_diff": -0.002126465582101056,
+      "ret_7d_stock": -0.1241969837752841,
+      "ret_7d_spyInv": -0.02396845992559582,
+      "ret_7d_diff": -0.14816544370087992
+    },
+    {
+      "date": "2025-10-20",
+      "ticker": "TSM",
+      "mentions": 2,
+      "avg_probs": {
+        "positive": 0.14904221623736902,
+        "negative": 0.08234718371792898,
+        "neutral": 0.768610600044702
+      },
+      "sentiment_score": 0.06669503251944003,
+      "signal": "buy",
+      "ret_1d_stock": -0.010715493149485722,
+      "ret_1d_spyInv": 1.4911017141350236e-05,
+      "ret_1d_diff": -0.010700582132344372,
+      "ret_7d_stock": 0.02482359364406106,
+      "ret_7d_spyInv": -0.02396845992559582,
+      "ret_7d_diff": 0.0008551337184652397
+    },
+    {
+      "date": "2025-10-19",
+      "ticker": "BRK",
+      "mentions": 3,
+      "avg_probs": {
+        "positive": 0.0326317419190253,
+        "negative": 0.7554583999787807,
+        "neutral": 0.21190985810219395
+      },
+      "sentiment_score": -0.7228266580597554,
+      "signal": "short",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": -1.4911017141350236e-05,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": 0.02396845992559582,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-10-19",
+      "ticker": "ERIC",
+      "mentions": 2,
+      "avg_probs": {
+        "positive": 0.06743002733163556,
+        "negative": 0.05236487129602485,
+        "neutral": 0.8802051013723395
+      },
+      "sentiment_score": 0.015065156035610705,
+      "signal": "buy",
+      "ret_1d_stock": 0.008421044600637417,
+      "ret_1d_spyInv": 1.4911017141350236e-05,
+      "ret_1d_diff": 0.008435955617778768,
+      "ret_7d_stock": 0.06315793489155008,
+      "ret_7d_spyInv": -0.02396845992559582,
+      "ret_7d_diff": 0.03918947496595426
+    },
+    {
+      "date": "2025-10-19",
+      "ticker": "NOK",
+      "mentions": 4,
+      "avg_probs": {
+        "positive": 0.06743002733163556,
+        "negative": 0.05236487129602485,
+        "neutral": 0.8802051013723395
+      },
+      "sentiment_score": 0.015065156035610705,
+      "signal": "buy",
+      "ret_1d_stock": -0.022767095196571274,
+      "ret_1d_spyInv": 1.4911017141350236e-05,
+      "ret_1d_diff": -0.022752184179429924,
+      "ret_7d_stock": 0.28371276265084044,
+      "ret_7d_spyInv": -0.02396845992559582,
+      "ret_7d_diff": 0.2597443027252446
+    },
+    {
+      "date": "2025-10-18",
+      "ticker": "RDDT",
+      "mentions": 1,
+      "avg_probs": {
+        "positive": 0.05891155396670519,
+        "negative": 0.021012859223290728,
+        "neutral": 0.9200755868100041
+      },
+      "sentiment_score": 0.03789869474341446,
+      "signal": "buy",
+      "ret_1d_stock": 0.015952247404600328,
+      "ret_1d_spyInv": 1.4911017141350236e-05,
+      "ret_1d_diff": 0.01596715842174168,
+      "ret_7d_stock": 0.040942358355622765,
+      "ret_7d_spyInv": -0.02396845992559582,
+      "ret_7d_diff": 0.016973898430026946
+    },
+    {
+      "date": "2025-10-18",
+      "ticker": "TSMC",
+      "mentions": 2,
+      "avg_probs": {
+        "positive": 0.03298293266900582,
+        "negative": 0.882920818485429,
+        "neutral": 0.08409624884556519
+      },
+      "sentiment_score": -0.8499378858164232,
+      "signal": "short",
+      "ret_1d_stock": null,
+      "ret_1d_spyInv": -1.4911017141350236e-05,
+      "ret_1d_diff": null,
+      "ret_7d_stock": null,
+      "ret_7d_spyInv": 0.02396845992559582,
+      "ret_7d_diff": null
+    },
+    {
+      "date": "2025-10-18",
+      "ticker": "SLV",
+      "mentions": 1,
+      "avg_probs": {
+        "positive": 0.07348304187146543,
+        "negative": 0.7937967718109729,
+        "neutral": 0.13272018631756166
+      },
+      "sentiment_score": -0.7203137299395075,
+      "signal": "short",
+      "ret_1d_stock": 0.08235541082657738,
+      "ret_1d_spyInv": -1.4911017141350236e-05,
+      "ret_1d_diff": 0.08234049980943603,
+      "ret_7d_stock": 0.094090560846818,
+      "ret_7d_spyInv": 0.02396845992559582,
+      "ret_7d_diff": 0.11805902077241381
+    },
+    {
+      "date": "2025-10-17",
+      "ticker": "LNG",
+      "mentions": 10,
+      "avg_probs": {
+        "positive": 0.039345033540101784,
+        "negative": 0.028364291467451102,
+        "neutral": 0.9322906749924472
+      },
+      "sentiment_score": 0.010980742072650682,
+      "signal": "buy",
+      "ret_1d_stock": 0.010778271064786571,
+      "ret_1d_spyInv": -0.010400477117627371,
+      "ret_1d_diff": 0.00037779394715919956,
+      "ret_7d_stock": -0.01351844907154598,
+      "ret_7d_spyInv": -0.03412149853298452,
+      "ret_7d_diff": -0.0476399476045305
+    },
+    {
+      "date": "2025-10-17",
+      "ticker": "GAP",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.0802069857056615,
+        "negative": 0.35359206070411897,
+        "neutral": 0.5662009535902195
+      },
+      "sentiment_score": -0.2733850749984575,
+      "signal": "short",
+      "ret_1d_stock": -0.01759255342849886,
+      "ret_1d_spyInv": 0.010400477117627371,
+      "ret_1d_diff": -0.007192076310871487,
+      "ret_7d_stock": -0.12870364491668207,
+      "ret_7d_spyInv": 0.03412149853298452,
+      "ret_7d_diff": -0.09458214638369755
+    },
+    {
+      "date": "2025-10-17",
+      "ticker": "EPC",
+      "mentions": 7,
+      "avg_probs": {
+        "positive": 0.03934503354010178,
+        "negative": 0.0283642914674511,
+        "neutral": 0.932290674992447
+      },
+      "sentiment_score": 0.010980742072650679,
+      "signal": "buy",
+      "ret_1d_stock": -0.013820369372274266,
+      "ret_1d_spyInv": -0.010400477117627371,
+      "ret_1d_diff": -0.024220846489901637,
+      "ret_7d_stock": -0.03109580755172603,
+      "ret_7d_spyInv": -0.03412149853298452,
+      "ret_7d_diff": -0.06521730608471055
+    },
+    {
+      "date": "2025-10-16",
+      "ticker": "OKLO",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.12888566789536735,
+        "negative": 0.019665402742138054,
+        "neutral": 0.8514489293624946
+      },
+      "sentiment_score": 0.10922026515322929,
+      "signal": "buy",
+      "ret_1d_stock": 0.007709386978570487,
+      "ret_1d_spyInv": -0.0056763137515907225,
+      "ret_1d_diff": 0.0020330732269797647,
+      "ret_7d_stock": -0.1523992032002237,
+      "ret_7d_spyInv": -0.0372365812552673,
+      "ret_7d_diff": -0.189635784455491
+    },
+    {
+      "date": "2025-10-16",
+      "ticker": "TE",
+      "mentions": 12,
+      "avg_probs": {
+        "positive": 0.12888566789536735,
+        "negative": 0.01966540274213805,
+        "neutral": 0.8514489293624945
+      },
+      "sentiment_score": 0.1092202651532293,
+      "signal": "buy",
+      "ret_1d_stock": -0.07889123263217257,
+      "ret_1d_spyInv": -0.0056763137515907225,
+      "ret_1d_diff": -0.08456754638376329,
+      "ret_7d_stock": -0.18336889616672747,
+      "ret_7d_spyInv": -0.0372365812552673,
+      "ret_7d_diff": -0.22060547742199477
+    },
+    {
+      "date": "2025-10-16",
+      "ticker": "NVTS",
+      "mentions": 6,
+      "avg_probs": {
+        "positive": 0.14755657953349136,
+        "negative": 0.011588824243743807,
+        "neutral": 0.8408545962227648
+      },
+      "sentiment_score": 0.13596775528974755,
+      "signal": "buy",
+      "ret_1d_stock": -0.06206015738493842,
+      "ret_1d_spyInv": -0.0056763137515907225,
+      "ret_1d_diff": -0.06773647113652914,
+      "ret_7d_stock": -0.11004480194722843,
+      "ret_7d_spyInv": -0.0372365812552673,
+      "ret_7d_diff": -0.14728138320249573
+    },
+    {
+      "date": "2025-10-15",
+      "ticker": "ABAT",
+      "mentions": 5,
+      "avg_probs": {
+        "positive": 0.07187506369018072,
+        "negative": 0.10766635291966609,
+        "neutral": 0.8204585833901531
+      },
+      "sentiment_score": -0.035791289229485365,
+      "signal": "short",
+      "ret_1d_stock": 0.3664804249018755,
+      "ret_1d_spyInv": -0.006810241559458086,
+      "ret_1d_diff": 0.3596701833424174,
+      "ret_7d_stock": 0.33184355904869123,
+      "ret_7d_spyInv": 0.018160797089779912,
+      "ret_7d_diff": 0.35000435613847114
+    },
+    {
+      "date": "2025-10-15",
+      "ticker": "BULL",
+      "mentions": 4,
+      "avg_probs": {
+        "positive": 0.03916307611694701,
+        "negative": 0.04343785798992697,
+        "neutral": 0.917399065893126
+      },
+      "sentiment_score": -0.0042747818729799575,
+      "signal": "short",
+      "ret_1d_stock": -0.012058600125990138,
+      "ret_1d_spyInv": -0.006810241559458086,
+      "ret_1d_diff": -0.018868841685448223,
+      "ret_7d_stock": 0.008613215396427454,
+      "ret_7d_spyInv": 0.018160797089779912,
+      "ret_7d_diff": 0.026774012486207366
+    },
+    {
+      "date": "2025-10-15",
+      "ticker": "TSLA",
+      "mentions": 3,
+      "avg_probs": {
+        "positive": 0.8872244772324911,
+        "negative": 0.018327956643686586,
+        "neutral": 0.09444756612382228
+      },
+      "sentiment_score": 0.8688965205888045,
+      "signal": "buy",
+      "ret_1d_stock": -0.01470755828163206,
+      "ret_1d_spyInv": 0.006810241559458086,
+      "ret_1d_diff": -0.007897316722173975,
+      "ret_7d_stock": -0.00328620635605803,
+      "ret_7d_spyInv": -0.018160797089779912,
+      "ret_7d_diff": -0.021447003445837942
+    }
+  ],
+  "summary_equal_weighted_ttest": {
+    "ret_1d_stock": {
+      "n": 73,
+      "mean": 0.006595216137176325,
+      "std": 0.06920912407646099,
+      "t": 0.8141925234447293,
+      "p": 0.41553466791705773,
+      "sig95": false,
+      "sig99": false
+    },
+    "ret_1d_diff": {
+      "n": 73,
+      "mean": 0.005955284681991967,
+      "std": 0.06690329818028612,
+      "t": 0.7605301384433762,
+      "p": 0.4469377612153469,
+      "sig95": false,
+      "sig99": false
+    },
+    "ret_7d_stock": {
+      "n": 55,
+      "mean": -0.019141335125163254,
+      "std": 0.1421154949798926,
+      "t": -0.99887729072971,
+      "p": 0.3178541384122795,
+      "sig95": false,
+      "sig99": false
+    },
+    "ret_7d_diff": {
+      "n": 55,
+      "mean": -0.02084759497016273,
+      "std": 0.14273176391731407,
+      "t": -1.083220006773482,
+      "p": 0.27871078146890227,
+      "sig95": false,
+      "sig99": false
+    }
+  },
+  "portfolio_means": {
+    "equal_weighted": {
+      "stock": {
+        "+1D": 0.006595216137176325,
+        "+7D": -0.019141335125163254
+      },
+      "diff": {
+        "+1D": 0.005955284681991967,
+        "+7D": -0.02084759497016273
+      }
+    },
+    "mention_weighted": {
+      "stock": {
+        "+1D": 0.00041630252377774704,
+        "+7D": -0.0400306144954644
+      },
+      "diff": {
+        "+1D": -0.00017564457395095705,
+        "+7D": -0.04065954328056105
+      }
+    }
+  }
+}
